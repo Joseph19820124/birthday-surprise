@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Love! ♡</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">♡ J & L</a>
+            <button class="nav-toggle" id="navToggle" aria-label="打开菜单">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#memories" class="nav-link">Memories</a></li>
+                <li><a href="#messages" class="nav-link">Messages</a></li>
+                <li><a href="#surprise" class="nav-link">Surprise</a></li>
+                <li><a href="#future" class="nav-link">Future</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-down" data-aos-duration="1000">
+                Happy Birthday, 宝贝！
+                <span class="heart-icon">♡</span>
+            </h1>
+            <h2 class="hero-date" data-aos="fade-up" data-aos-delay="300">2.26 Forever</h2>
+            <p class="hero-from" data-aos="fade-up" data-aos-delay="500">
+                From Joseph, with all my love<br>
+                <span class="year">2026</span>
+            </p>
+            <a href="#memories" class="hero-btn" data-aos="zoom-in" data-aos-delay="700">
+                <span class="btn-text">开启我们的生日之旅</span>
+                <span class="btn-arrow">→</span>
+                <span class="btn-heart">♡</span>
+            </a>
+        </div>
+        <a href="#memories" class="scroll-indicator">
+            <span class="scroll-text">向下滚动</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+        <!-- Floating Hearts -->
+        <div class="floating-hearts" id="floatingHearts"></div>
+    </section>
+
+    <!-- Memories Section -->
+    <section id="memories" class="memories">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon">📸</span>
+                我们的回忆
+                <span class="title-sub">Our Beautiful Moments</span>
+            </h2>
+            <div class="photo-grid">
+                <div class="photo-item photo-tall" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&h=600&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2024.05</span>
+                        <p class="photo-caption">我们的第一次旅行</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-aos="fade-up" data-aos-delay="150">
+                    <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=400&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2024.07</span>
+                        <p class="photo-caption">海边的日落</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=400&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2024.08</span>
+                        <p class="photo-caption">一起做饭的时光</p>
+                    </div>
+                </div>
+                <div class="photo-item photo-wide" data-aos="fade-up" data-aos-delay="250">
+                    <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2024.10</span>
+                        <p class="photo-caption">秋天的公园漫步</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=400&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2024.12</span>
+                        <p class="photo-caption">圣诞节的惊喜</p>
+                    </div>
+                </div>
+                <div class="photo-item photo-tall" data-aos="fade-up" data-aos-delay="350">
+                    <img src="https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?w=400&h=600&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2025.01</span>
+                        <p class="photo-caption">新年的第一个拥抱</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=400&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2025.02</span>
+                        <p class="photo-caption">情人节的玫瑰</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-aos="fade-up" data-aos-delay="450">
+                    <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=400&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2025.05</span>
+                        <p class="photo-caption">山顶的日出</p>
+                    </div>
+                </div>
+                <div class="photo-item photo-wide" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?w=600&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2025.08</span>
+                        <p class="photo-caption">我们的周年纪念</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-aos="fade-up" data-aos-delay="550">
+                    <img src="https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?w=400&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2025.11</span>
+                        <p class="photo-caption">冬天的第一场雪</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-aos="fade-up" data-aos-delay="600">
+                    <img src="https://images.unsplash.com/photo-1516589091380-5d8e87df6999?w=400&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">2026.01</span>
+                        <p class="photo-caption">每一刻都是珍贵</p>
+                    </div>
+                </div>
+                <div class="photo-item" data-aos="fade-up" data-aos-delay="650">
+                    <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&h=400&fit=crop" alt="回忆照片" loading="lazy">
+                    <div class="photo-overlay">
+                        <span class="photo-date">Forever</span>
+                        <p class="photo-caption">未来还有更多</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Messages Section -->
+    <section id="messages" class="messages">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon">💌</span>
+                写给你的情话
+                <span class="title-sub">Words from My Heart</span>
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <span class="timeline-date">第一次见面</span>
+                        <div class="timeline-heart"><i class="fas fa-heart"></i></div>
+                        <p class="timeline-text typewriter" data-text="那天的阳光很好，但都比不上你的笑容。从那一刻起，我就知道，你是我要找的人。">那天的阳光很好，但都比不上你的笑容。从那一刻起，我就知道，你是我要找的人。</p>
+                    </div>
+                </div>
+                <div class="timeline-item right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <span class="timeline-date">在一起的日子</span>
+                        <div class="timeline-heart"><i class="fas fa-heart"></i></div>
+                        <p class="timeline-text">每天早上醒来，第一个想到的就是你。你让平凡的日子都变得闪闪发光。</p>
+                    </div>
+                </div>
+                <div class="timeline-item left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <span class="timeline-date">那些小事</span>
+                        <div class="timeline-heart"><i class="fas fa-heart"></i></div>
+                        <p class="timeline-text">喜欢你做饭时专注的样子，喜欢你笑起来眯着眼睛的样子，喜欢你撒娇时软软的声音。喜欢关于你的一切。</p>
+                    </div>
+                </div>
+                <div class="timeline-item right" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <span class="timeline-date">生日这天</span>
+                        <div class="timeline-heart"><i class="fas fa-heart"></i></div>
+                        <p class="timeline-text">今天是你的生日，也是这个世界最美好的一天。谢谢你来到这个世界，谢谢你来到我的世界。</p>
+                    </div>
+                </div>
+                <div class="timeline-item left" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <span class="timeline-date">我的承诺</span>
+                        <div class="timeline-heart"><i class="fas fa-heart"></i></div>
+                        <p class="timeline-text">无论未来如何，我都会一直陪在你身边。开心的时候陪你笑，难过的时候借你肩膀。我爱你，永远。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="signature" data-aos="zoom-in">
+                <p class="signature-text">Forever Yours,</p>
+                <p class="signature-name">Joseph</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surprise Section -->
+    <section id="surprise" class="surprise">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon">🎁</span>
+                专属惊喜
+                <span class="title-sub">A Special Gift for You</span>
+            </h2>
+            <div class="surprise-container" id="surpriseContainer">
+                <!-- Gift Box (Before Opening) -->
+                <div class="gift-box-wrapper" id="giftBoxWrapper" data-aos="zoom-in">
+                    <div class="gift-box" id="giftBox">
+                        <div class="gift-lid">
+                            <div class="gift-bow"></div>
+                        </div>
+                        <div class="gift-body"></div>
+                    </div>
+                    <button class="surprise-btn" id="openGiftBtn">
+                        <span class="btn-icon"><i class="fas fa-gift"></i></span>
+                        <span class="btn-text">点击拆开你的专属惊喜</span>
+                    </button>
+                </div>
+
+                <!-- Surprise Content (After Opening) -->
+                <div class="surprise-content" id="surpriseContent">
+                    <div class="surprise-card">
+                        <div class="surprise-header">
+                            <h3>🎂 生日快乐，我最爱的人！</h3>
+                        </div>
+                        <div class="surprise-body">
+                            <div class="surprise-image">
+                                <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=600&h=400&fit=crop" alt="惊喜图片">
+                            </div>
+                            <div class="surprise-message">
+                                <p>亲爱的宝贝，</p>
+                                <p>在这个特别的日子里，我想告诉你：</p>
+                                <p class="highlight">你是我这辈子最美的意外，最好的礼物。</p>
+                                <p>希望这个小小的网站能给你带来惊喜和感动。虽然比不上星星和月亮，但这里的每一个字、每一张图，都是我对你满满的爱。</p>
+                                <p>愿你新的一岁，健康快乐，心想事成！</p>
+                                <p class="ending">永远爱你的 Joseph ♡</p>
+                            </div>
+                        </div>
+                        <button class="more-surprise-btn" id="moreSurpriseBtn">
+                            <i class="fas fa-heart"></i>
+                            再来一波爱心雨
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Section -->
+    <section id="future" class="future">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-icon">✨</span>
+                我们的未来
+                <span class="title-sub">Dreams to Achieve Together</span>
+            </h2>
+            <div class="future-grid">
+                <div class="future-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="future-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>环游世界</h3>
+                    <p>一起去看极光、看星空、看所有美丽的风景</p>
+                </div>
+                <div class="future-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="future-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>温馨小家</h3>
+                    <p>有一个属于我们的家，养一只可爱的猫咪</p>
+                </div>
+                <div class="future-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="future-icon">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3>海边假期</h3>
+                    <p>每年夏天，去海边吹吹风、晒太阳</p>
+                </div>
+                <div class="future-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="future-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>白头偕老</h3>
+                    <p>执子之手，与子偕老，直到永远</p>
+                </div>
+            </div>
+            <div class="future-ending" data-aos="fade-up" data-aos-delay="500">
+                <p class="ending-text">不管未来有多少挑战，</p>
+                <p class="ending-text">只要牵着你的手，</p>
+                <p class="ending-highlight">我什么都不怕。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Made with <span class="footer-heart">❤️</span> by Joseph
+                </p>
+                <p class="footer-date">Feb 2026</p>
+                <div class="music-control">
+                    <button class="music-btn" id="musicBtn" title="播放/暂停背景音乐">
+                        <i class="fas fa-music"></i>
+                        <span class="music-text">背景音乐</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-hearts"></div>
+    </footer>
+
+    <!-- Background Audio (Optional - Add your own audio file) -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Canvas for Confetti -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
